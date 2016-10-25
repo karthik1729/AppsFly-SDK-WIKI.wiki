@@ -21,7 +21,7 @@ Override your Application Instance's
 	@Override
 	public void onCreate() {
 		super.onCreate();
-		String repoUrl = "http://s3-ap-southeast-1.amazonaws.com/repo.appsfly.io";
+		String repoUrl = "REPO_URL"; // Current repo url is 'http://s3-ap-southeast-1.amazonaws.com/repo.appsfly.io'
 		String projectId = "PROJECT_ID"; // Project under which MicroApp is created
 		String microAppId = "MICROAPP_ID"; // MicroApp Id
 		String associationKey = "YOUR_ASSOCIATION_KEY"; // Association key created on the dashboard
@@ -31,7 +31,9 @@ Override your Application Instance's
 		AppsFlyProvider.getInstance().initialize(appsFlyClientConfigs, this);
 	}
 
-> Note: 'http://s3-ap-southeast-1.amazonaws.com/repo.appsfly.io' is our current AppsFly repository URL.
+> Note: This will start the process of syncing MicroApp Metadata required to run MicroApp in your application.
+
+
 
 
 
