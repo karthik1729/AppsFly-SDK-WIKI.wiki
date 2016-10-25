@@ -16,6 +16,21 @@ This library has the dependency on Core Library. This will enable developer to f
 
 
 ###Step 3
+Override your Application Instance's 
+
+	@Override
+	public void onCreate() {
+		super.onCreate();
+		String repoUrl = "http://s3-ap-southeast-1.amazonaws.com/repo.appsfly.io";
+		ArrayList<AppsFlyClientConfig> appsFlyClientConfigs = new ArrayList<AppsFlyClientConfig>();
+		AppsFlyClientConfig appsflyConfig = new AppsFlyClientConfig("57b9ff416603cb0f006419fb","57bc867d2f98830f00cae2a2",  "5b471b2f-92c2-4017-b312-fd3fdf4b4cbc", repoUrl);
+		appsFlyClientConfigs.add(appsflyConfig);
+		AppsFlyProvider.getInstance().initialize(appsFlyClientConfigs, this);
+	}
+
+
+
+
 
 
 
