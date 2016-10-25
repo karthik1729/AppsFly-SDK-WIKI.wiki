@@ -13,3 +13,9 @@ Download [AppsFlyMicroApps.AAR](https://s3.ap-south-1.amazonaws.com/appsfly-reso
 This library has the dependency on Core Library. This will enable developer to fly in MicroApps into the user's context of his application.
 
 > Note: if you are not gonna use MicroApps in your application you can skip Step 2.
+
+
+###Step 3
+
+
+
