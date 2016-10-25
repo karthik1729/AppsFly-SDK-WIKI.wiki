@@ -1,3 +1,5 @@
+We are still working on setting up our Nexus Repositories. Please download our AAR bundles to integrate our SDK.
+
 Download AppsFlyCore.AAR
 
 Core is library have all the libraries to run Appsfly Plugins.
