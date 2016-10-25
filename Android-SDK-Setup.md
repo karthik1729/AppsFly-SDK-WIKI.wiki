@@ -37,9 +37,9 @@ Override your Application Instance's
 
 ###Step 4
 
-You can present the MicroApp with the following snippet anywhere you want.
+You can present the MicroApp by running the following snippet anywhere you want.
 
 	AppsFlyProvider.getInstance().presentApp("MICROAPP_ID", "ASSOCIATION_ID", "INTENT", new JSONObject("USER_CONTEXT_IN_JSON_FORMAT"), context);
 
-
+> Note: This step will create a overlay activity showing the MicroApp.
 
