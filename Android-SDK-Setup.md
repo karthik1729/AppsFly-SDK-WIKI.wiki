@@ -28,7 +28,7 @@ Override your Application Instance's
 		AppsFlyProvider.getInstance().initialize(appsFlyClientConfigs, this);
 	}
 
-
+> Note: 'http://s3-ap-southeast-1.amazonaws.com/repo.appsfly.io' is our current AppsFly repository URL.
 
 
 
