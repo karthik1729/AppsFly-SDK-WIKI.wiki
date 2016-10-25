@@ -26,7 +26,8 @@ This library has the dependency on Core Library. This will enable developer to f
 	compile 'com.google.android.gms:play-services-maps:+'
 	compile 'com.google.android.gms:play-services-places:+'
 
-> Note: Sorry for the inconvenience. There is no need to manage these dependencies once the Nexus repos are in place. And we are also removing any extra components like maps and places in our next versions.
+> You can skip step 3 if you are not including MicroApp SDK.
+> Note: Sorry for the inconvenience due to these extra dependencies. There is no need to manage these dependencies once our Nexus repos are in place. And we are also removing any extra components like maps and places in our next versions.
 
 ###Step 4
 #### Initialize runtime with microApp configurations
