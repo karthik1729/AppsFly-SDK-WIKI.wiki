@@ -22,8 +22,11 @@ Override your Application Instance's
 	public void onCreate() {
 		super.onCreate();
 		String repoUrl = "http://s3-ap-southeast-1.amazonaws.com/repo.appsfly.io";
+		String projectId = "PROJECT_ID"; // Project under which MicroApp is created
+		String microAppId = "MICROAPP_ID"; // MicroApp Id
+		String associationKey = "YOUR_ASSOCIATION_KEY"; // Association key created on the dashboard
 		ArrayList<AppsFlyClientConfig> appsFlyClientConfigs = new ArrayList<AppsFlyClientConfig>();
-		AppsFlyClientConfig appsflyConfig = new AppsFlyClientConfig("57b9ff416603cb0f006419fb","57bc867d2f98830f00cae2a2",  "5b471b2f-92c2-4017-b312-fd3fdf4b4cbc", repoUrl);
+		AppsFlyClientConfig appsflyConfig = new AppsFlyClientConfig(projectId, microAppId,  associationKey, repoUrl);
 		appsFlyClientConfigs.add(appsflyConfig);
 		AppsFlyProvider.getInstance().initialize(appsFlyClientConfigs, this);
 	}
