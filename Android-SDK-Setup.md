@@ -47,7 +47,7 @@ Override your Application Instance's
 		AppsFlyProvider.getInstance().initialize(appsFlyClientConfigs, this);
 	}
 
-> Note: This will start the process of syncing MicroApp Metadata required to run MicroApp in your application.
+> Note: This will start the process of syncing MicroApp Metadata required to run MicroApp in your application. PROJECT_ID, MICROAPP_ID & ASSOCICATION_KEY can be obtained from MicroApp Service Provider.
 
 
 
