@@ -14,3 +14,8 @@
 
 	Intent Name: show_ticket
 	Intent Data: {emailId:EMAIL_ID,signupId:SIGNUP_ID}
+
+###Sample Data
+	EVENT_ID:110571
+	EMAIL_ID:akshay.tiwari@appsfly.io
+	SIGNUP_ID:877846
