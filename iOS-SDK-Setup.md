@@ -39,12 +39,12 @@ Override your AppDelegate method
 
 You can present the MicroApp by running the following snippet anywhere you want.
 
-[[AFProvider sharedProvider] presentAppWithAppId:APP_ID
-                                       associationId:ASSOCICATION_KEY
-                                        intentString:INTENT
-                                          intentData:INTENT_DATA
-                                  overViewController:controller
-                                          fullScreen:YES
-                                         andDelegate:self];
+	[[AFProvider sharedProvider] presentAppWithAppId:APP_ID
+	                                       associationId:ASSOCICATION_KEY
+	                                        intentString:INTENT
+	                                          intentData:INTENT_DATA
+	                                  overViewController:controller
+	                                          fullScreen:YES
+	                                         andDelegate:self];
 
 > Note: This step will create a overlay controller presenting the MicroApp.
