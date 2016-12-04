@@ -19,13 +19,13 @@ Override your AppDelegate method
 	@implementation AppDelegate
 	
 	#define APPSFLY_REPO @"http://s3-ap-southeast-1.amazonaws.com/repo.appsfly.io"
-	#define PRODUCT_ID @"PROJECT_ID"
-	#define APP_ID @"APP_ID"
+	#define PROJECT_ID @"PROJECT_ID"
+	#define MICROAPP_ID @"MICROAPP_ID"
 	#define APP_ASSOCIATION_KEY @"APP_ASSOCIATION_KEY"
 	
 	- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
 	    AFClientConfig *config = [[AFClientConfig alloc] initWithProductId:PROJECT_ID
-	                                                                 appId:APP_ID
+	                                                                 appId:MICROAPP_ID
 	                                                        associationKey:APP_ASSOCIATION_KEY
 	                                                            andRepoURL:APPSFLY_REPO];
 	    NSArray *configs = @[config];
