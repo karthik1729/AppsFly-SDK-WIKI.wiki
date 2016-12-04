@@ -3,6 +3,11 @@ Download [AppsFlyIOSSDK-SimulatorRelease.AAR](https://s3.ap-south-1.amazonaws.co
 
 ###Step 2
 Integrate the dependencies of Core and MicroAppSDKs to your project.
+Include the following system Frameworks along
+Webkit.framework
+JavascriptCore.framework
+CoreText.framework
+Security.framework
 
 ###Step 3
 #### Initialize runtime with microApp configurations
