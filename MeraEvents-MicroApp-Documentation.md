@@ -6,6 +6,9 @@
 	ASSOCICATION_KEY : "7d1180fa-c902-4797-9856-8bf6bb263849"
 
 ###Intents
+	Intent Name: get_event_list
+	Intent Data: {}
+
 	Intent Name: get_ticket_details
 	Intent Data: {eventId:EVENT_ID}
 
