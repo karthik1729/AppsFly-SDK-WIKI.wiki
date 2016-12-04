@@ -1,5 +1,5 @@
 ###Step 1
-Download [AppsFlyIOSSDK-SimulatorRelease.AAR](https://s3.ap-south-1.amazonaws.com/appsfly-resources/AppsFlyIOSSDK-SimulatorRelease.zip) & [AppsFlyIOSSDK-DeviceRelease](https://s3.ap-south-1.amazonaws.com/appsfly-resources/AppsFlyIOSSDK-DeviceRelease.zip).
+Download [AppsFlyIOSSDK-SimulatorRelease](https://s3.ap-south-1.amazonaws.com/appsfly-resources/AppsFlyIOSSDK-SimulatorRelease.zip) & [AppsFlyIOSSDK-DeviceRelease](https://s3.ap-south-1.amazonaws.com/appsfly-resources/AppsFlyIOSSDK-DeviceRelease.zip).
 
 ###Step 2
 Integrate the dependencies of Core and MicroAppSDKs to your project.
