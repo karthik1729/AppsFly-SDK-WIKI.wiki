@@ -6,11 +6,11 @@
 	ASSOCICATION_KEY : "7d1180fa-c902-4797-9856-8bf6bb263849"
 
 ###Intents
-> Intent Name: get_ticket_details
-> Intent Data: {eventId:EVENT_ID}
+	Intent Name: get_ticket_details
+	Intent Data: {eventId:EVENT_ID}
 
-> Intent Name: get_event_details
-> Intent Data: {eventId:EVENT_ID}
+	Intent Name: get_event_details
+	Intent Data: {eventId:EVENT_ID}
 
-> Intent Name: show_ticket
-> Intent Data: {emailId:EMAIL_ID,signupId:SIGNUP_ID}
+	Intent Name: show_ticket
+	Intent Data: {emailId:EMAIL_ID,signupId:SIGNUP_ID}
