@@ -7,16 +7,16 @@
 
 ###Intents
 	Intent Name: get_event_list
-	Intent Data: {}
+	USER_CONTEXT_IN_JSON_FORMAT(or Intent Data): {}
 
 	Intent Name: get_ticket_details
-	Intent Data: {eventId:EVENT_ID}
+	USER_CONTEXT_IN_JSON_FORMAT(or Intent Data): {eventId:EVENT_ID}
 
 	Intent Name: get_event_details
-	Intent Data: {eventId:EVENT_ID}
+	USER_CONTEXT_IN_JSON_FORMAT(or Intent Data): {eventId:EVENT_ID}
 
 	Intent Name: show_ticket
-	Intent Data: {emailId:EMAIL_ID,signupId:SIGNUP_ID}
+	USER_CONTEXT_IN_JSON_FORMAT(or Intent Data): {emailId:EMAIL_ID,signupId:SIGNUP_ID}
 
 ###Sample Data
 	EVENT_ID:110571
