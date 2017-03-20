@@ -25,9 +25,13 @@ This library has the dependency on Core Library. This will enable developer to f
 	compile 'com.android.support:appcompat-v7:+'
 	compile 'com.google.android.gms:play-services-maps:+'
 	compile 'com.google.android.gms:play-services-places:+'
+        compile 'net.steamcrafted:materialiconlib:1.0.9'
+
+
+
 
 > You can skip step 3 if you are not including MicroApp SDK.
-> Note: Sorry for the inconvenience due to these extra dependencies. There is no need to manage these dependencies once our Nexus repos are in place. And we are also removing any extra components like maps and places in our next versions.
+> Note: Sorry for the inconvenience due to these extra dependencies. There is no need to manage these dependencies once our Nexus repos are in place. 
 
 ###Step 4
 #### Initialize runtime with microApp configurations
