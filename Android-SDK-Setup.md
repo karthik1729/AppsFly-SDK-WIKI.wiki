@@ -17,6 +17,7 @@ This library has the dependency on Core Library. This will enable developer to f
 > Note: if you are not gonna use MicroApps in your application you can skip Step 2.
 
 ###Step 3
+
 ####Add Dependencies to your gradle
 
     compile 'com.squareup.duktape:duktape-android:0.9.6'
