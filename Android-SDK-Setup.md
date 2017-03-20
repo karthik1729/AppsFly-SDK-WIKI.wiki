@@ -1,24 +1,24 @@
 We are still working on setting up our Nexus Repositories. Please download our AAR bundles to integrate our SDK.
 
 
-###Step 1
-####Download Core Library
+### Step 1
+#### Download Core Library
 Download [AppsFlyCore.AAR](https://s3.ap-south-1.amazonaws.com/appsfly-resources/core-nightly-release.0.01.aar)
 
 Core is library have all the libraries to run Appsfly Plugins.
 
 
-###Step 2
-####Download MicroApp Library
+### Step 2
+#### Download MicroApp Library
 Download [AppsFlyMicroApps.AAR](https://s3.ap-south-1.amazonaws.com/appsfly-resources/microapps-nightly-release.0.01.aar)
 
 This library has the dependency on Core Library. This will enable developer to fly in MicroApps into the user's context of his application.
 
 > Note: if you are not gonna use MicroApps in your application you can skip Step 2.
 
-###Step 3
+### Step 3
 
-####Add Dependencies to your gradle
+#### Add Dependencies to your gradle
 
     compile 'com.squareup.duktape:duktape-android:0.9.6'
     compile 'net.steamcrafted:materialiconlib:1.0.9'
@@ -35,7 +35,7 @@ This library has the dependency on Core Library. This will enable developer to f
 > You can skip step 3 if you are not including MicroApp SDK.
 > Note: Sorry for the inconvenience due to these extra dependencies. There is no need to manage these dependencies once our Nexus repos are in place. 
 
-###Step 4
+### Step 4
 #### Initialize runtime with microApp configurations
 
 Override your Application Instance's 
@@ -57,7 +57,7 @@ Override your Application Instance's
 
 
 
-###Step 4
+### Step 4
 #### Fly in MicroApp into context of user
 
 You can present the MicroApp by running the following snippet anywhere you want.
