@@ -1,9 +1,9 @@
 ###Configuration
 
-	PROJECT_ID : "580d9f43cea2f3000ffe492e"
-	MICROAPP_ID : "58121c92cea2f3000ffe4930"
-	This is staging assiciation key. You will be assigned your prod association by MeraEvents Dev Team and provided.
-	ASSOCICATION_KEY : "7d1180fa-c902-4797-9856-8bf6bb263849"
+	PROJECT_ID : "58c68e8b862dc10011305adb"
+	MICROAPP_ID : "58c68e97862dc10011305adc"
+	This is staging association key. You will be assigned your prod association by MeraEvents Dev Team and provided.
+	ASSOCICATION_KEY : "0bc7bd4d-56fb-4801-9216-f1fb5d311ac1"
 
 ###Intents
 	Intent Name: get_event_list
