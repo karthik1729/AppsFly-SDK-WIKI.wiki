@@ -19,14 +19,14 @@ This library has the dependency on Core Library. This will enable developer to f
 ###Step 3
 ####Add Dependencies to your gradle
 
-`compile 'com.squareup.duktape:duktape-android:0.9.6'
-compile 'net.steamcrafted:materialiconlib:1.0.9'
-compile 'com.google.android:flexbox:+'
-compile 'com.android.support:design:+'
-compile 'com.android.support:appcompat-v7:+'
-compile 'com.google.android.gms:play-services-maps:+'
-compile 'com.google.android.gms:play-services-places:+'
-compile 'net.steamcrafted:materialiconlib:1.0.9'`
+`compile 'com.squareup.duktape:duktape-android:0.9.6'`
+`compile 'net.steamcrafted:materialiconlib:1.0.9'`
+`compile 'com.google.android:flexbox:+'`
+`compile 'com.android.support:design:+'`
+`compile 'com.android.support:appcompat-v7:+'`
+`compile 'com.google.android.gms:play-services-maps:+'`
+`compile 'com.google.android.gms:play-services-places:+'`
+`compile 'net.steamcrafted:materialiconlib:1.0.9'`
 
 
 
