@@ -60,9 +60,9 @@ Override your Application Instance's
 ### Step 4
 #### Fly in MicroApp into context of user
 
-You can present the MicroApp by running the following snippet anywhere you want.
+To launch the MicroApp by running the following snippet anywhere you want.
 
-	AppsFlyProvider.getInstance().presentApp("MICROAPP_ID", "ASSOCIATION_ID", "INTENT", new JSONObject("USER_CONTEXT_IN_JSON_FORMAT"), context);
+	AppsFlyProvider.getInstance().pushApp("MICROAPP_ID", "ASSOCIATION_ID", "INTENT", new JSONObject("USER_CONTEXT_IN_JSON_FORMAT"), context);
 
 > Note: This step will create a overlay activity showing the MicroApp.
 
