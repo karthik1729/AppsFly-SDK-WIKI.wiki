@@ -14,26 +14,25 @@ Download [AppsFlyMicroApps.AAR](https://appsfly-aar.s3.amazonaws.com/micro-app-r
 
 This library has the dependency on Core Library. This will enable developer to fly in MicroApps into the user's context of his application.
 
-> Note: if you are not gonna use MicroApps in your application you can skip Step 2.
+> Note: If MicroApps are not used in the publisher application, skip Step 2.
 
 ### Step 3
 
 #### Add Dependencies to your gradle
 
-    compile 'com.squareup.duktape:duktape-android:0.9.6'
+    compile('org.eclipse.paho:org.eclipse.paho.client.mqttv3:1.0.2') {exclude module: 'support-v4'}
+    compile('org.eclipse.paho:org.eclipse.paho.android.service:1.0.2') {exclude module: 'support-v4'}
+    compile 'com.android.support:appcompat-v7:25.2.0'
+    compile 'com.squareup.duktape:duktape-android:1.1.0'
     compile 'net.steamcrafted:materialiconlib:1.0.9'
-    compile 'com.google.android:flexbox:+'
-    compile 'com.android.support:design:+'
-    compile 'com.android.support:appcompat-v7:+'
-    compile 'com.google.android.gms:play-services-maps:+'
-    compile 'com.google.android.gms:play-services-places:+'
-    compile 'net.steamcrafted:materialiconlib:1.0.9'
+    compile 'com.android.support:design:25.2.0'
+    compile 'com.android.support:appcompat-v7:25.2.0'
 
 
 
-
-> You can skip step 3 if you are not including MicroApp SDK.
-> Note: Sorry for the inconvenience due to these extra dependencies. There is no need to manage these dependencies once our Nexus repos are in place. 
+> Skip step 3 if MicroApp SDK is not included.
+> Also, if a support dependency is already added to the project, be sure to exclude it as written above.
+> Note: Our Nexus repo will be setup soon for ease of managing any dependencies.
 
 ### Step 4
 #### Initialize runtime with microApp configurations
