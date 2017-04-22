@@ -18,7 +18,7 @@ This library has the dependency on Core Library. This will enable developer to f
 
 ### Step 3
 
-#### Add Dependencies to your gradle
+#### Add Dependencies to your module's gradle file
 
     compile('org.eclipse.paho:org.eclipse.paho.client.mqttv3:1.0.2') {exclude module: 'support-v4'}
     compile('org.eclipse.paho:org.eclipse.paho.android.service:1.0.2') {exclude module: 'support-v4'}
@@ -26,7 +26,6 @@ This library has the dependency on Core Library. This will enable developer to f
     compile 'com.squareup.duktape:duktape-android:1.1.0'
     compile 'net.steamcrafted:materialiconlib:1.0.9'
     compile 'com.android.support:design:25.2.0'
-    compile 'com.android.support:appcompat-v7:25.2.0'
 
 
 
