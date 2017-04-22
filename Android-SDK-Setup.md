@@ -18,7 +18,16 @@ This library has the dependency on Core Library. This will enable developer to f
 
 ### Step 3
 
-#### Add Dependencies to your module's gradle file
+#### Add the dowloaded libraries as modules to the parent android project.
+
+Add Core and MicroApp libraries individually as modules in the project structure.
+
+Goto Project Structure -> Add module (+)
+
+
+### Step 4
+
+#### Add Dependencies to your main module's gradle file
 
     compile('org.eclipse.paho:org.eclipse.paho.client.mqttv3:1.0.2') {exclude module: 'support-v4'}
     compile('org.eclipse.paho:org.eclipse.paho.android.service:1.0.2') {exclude module: 'support-v4'}
@@ -26,14 +35,17 @@ This library has the dependency on Core Library. This will enable developer to f
     compile 'com.squareup.duktape:duktape-android:1.1.0'
     compile 'net.steamcrafted:materialiconlib:1.0.9'
     compile 'com.android.support:design:25.3.1'
-
+    compile project(':core-v-1-0-2')
+    compile project(':micro-app-v-1-0-2')
 
 
 > Skip step 3 if MicroApp SDK is not included.
-> Also, if a support dependency is already added to the project, be sure to exclude it as written above.
-> Note: Our Nexus repo will be setup soon for ease of managing any dependencies.
+> Also, if a support dependency is already added to the project, be sure to exclude it as above.
+> Note: Our Nexus repo will be setup soon for managing these dependencies.
 
-### Step 4
+
+### Step 5
+
 #### Initialize runtime with microApp configurations
 
 Override your Application's Instance onCreate() method 
@@ -45,6 +57,7 @@ Override your Application's Instance onCreate() method
 		String projectId = "PROJECT_ID"; // Project under which MicroApp is created
 		String microAppId = "MICROAPP_ID"; // MicroApp Id
 		String associationKey = "YOUR_ASSOCIATION_KEY"; // Association key created on the dashboard
+
 		ArrayList<AppsFlyClientConfig> appsFlyClientConfigs = new ArrayList<AppsFlyClientConfig>();
 		AppsFlyClientConfig appsflyConfig = new AppsFlyClientConfig(projectId, microAppId,  associationKey, repoUrl);
 		appsFlyClientConfigs.add(appsflyConfig);
@@ -55,7 +68,8 @@ Override your Application's Instance onCreate() method
 
 
 
-### Step 4
+### Step 6
+
 #### Fly in MicroApp into context of user
 
 To launch the MicroApp by running the following snippet anywhere you want.
