@@ -5,7 +5,7 @@ We are still working on setting up our Nexus Repositories. Please download our A
 #### Download Core Library
 Download [AppsFlyCore.AAR](https://appsfly-aar.s3.amazonaws.com/core-v-1-0-2.aar)
 
-Core is library have all the libraries to run Appsfly Plugins.
+Core library has all the libraries to run Appsfly Plugins.
 
 
 ### Step 2
@@ -22,10 +22,10 @@ This library has the dependency on Core Library. This will enable developer to f
 
     compile('org.eclipse.paho:org.eclipse.paho.client.mqttv3:1.0.2') {exclude module: 'support-v4'}
     compile('org.eclipse.paho:org.eclipse.paho.android.service:1.0.2') {exclude module: 'support-v4'}
-    compile 'com.android.support:appcompat-v7:25.2.0'
+    compile 'com.android.support:appcompat-v7:25.3.1'
     compile 'com.squareup.duktape:duktape-android:1.1.0'
     compile 'net.steamcrafted:materialiconlib:1.0.9'
-    compile 'com.android.support:design:25.2.0'
+    compile 'com.android.support:design:25.3.1'
 
 
 
@@ -36,7 +36,7 @@ This library has the dependency on Core Library. This will enable developer to f
 ### Step 4
 #### Initialize runtime with microApp configurations
 
-Override your Application Instance's 
+Override your Application's Instance onCreate() method 
 
 	@Override
 	public void onCreate() {
@@ -60,7 +60,7 @@ Override your Application Instance's
 
 To launch the MicroApp by running the following snippet anywhere you want.
 
-	AppsFlyProvider.getInstance().pushApp("MICROAPP_ID", "ASSOCIATION_ID", "INTENT", new JSONObject("USER_CONTEXT_IN_JSON_FORMAT"), context);
+	AppsFlyProvider.getInstance().pushApp("MICROAPP_ID", "ASSOCIATION_ID", "INTENT", new JSONObject(){"USER_CONTEXT_IN_JSON_FORMAT"}, context);
 
 > Note: This step will create a overlay activity showing the MicroApp.
 
