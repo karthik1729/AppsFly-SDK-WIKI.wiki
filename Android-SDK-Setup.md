@@ -3,14 +3,14 @@ We are still working on setting up our Nexus Repositories. Please download our A
 
 ### Step 1
 #### Download Core Library
-Download [AppsFlyCore.AAR](https://appsfly-aar.s3.amazonaws.com/core-v-1-0-2.aar)
+Download [AppsFlyCore.AAR](https://s3.ap-south-1.amazonaws.com/appsfly-aar/core-v-1-0-3.aar)
 
 Core library has all the libraries to run Appsfly Plugins.
 
 
 ### Step 2
 #### Download MicroApp Library
-Download [AppsFlyMicroApps.AAR](https://appsfly-aar.s3.amazonaws.com/micro-app-v-1-0-2.aar)
+Download [AppsFlyMicroApps.AAR](https://s3.ap-south-1.amazonaws.com/appsfly-aar/micro-app-v-1-0-3.aar)
 
 This library has the dependency on Core Library. This will enable developer to fly in MicroApps into the user's context of his application.
 
