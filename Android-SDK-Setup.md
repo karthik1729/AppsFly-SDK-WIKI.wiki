@@ -35,8 +35,8 @@ Goto Project Structure -> Add module (+)
     compile 'com.squareup.duktape:duktape-android:1.1.0'
     compile 'net.steamcrafted:materialiconlib:1.0.9'
     compile 'com.android.support:design:25.3.1'
-    compile project(':core-v-1-0-2')
-    compile project(':micro-app-v-1-0-2')
+    compile project(':core-v-1-0-3')
+    compile project(':micro-app-v-1-0-3')
 
 
 > Skip step 3 if MicroApp SDK is not included.
