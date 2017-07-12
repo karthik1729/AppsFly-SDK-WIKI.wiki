@@ -3,14 +3,13 @@ We are still working on setting up our Nexus Repositories. Please download our A
 
 ### Step 1
 #### Download Core Library
-Download [AppsFlyCore.AAR](https://s3.ap-south-1.amazonaws.com/appsfly-aar/core-v-1-0-3.aar)
+Download [AppsFlyCore.AAR](https://s3.ap-south-1.amazonaws.com/appsfly-aar/core_v-0-1-1.aar)
 
 Core library has all the libraries to run Appsfly Plugins.
 
-
 ### Step 2
 #### Download MicroApp Library
-Download [AppsFlyMicroApps.AAR](https://s3.ap-south-1.amazonaws.com/appsfly-aar/micro-app-v-1-0-3.aar)
+Download [AppsFlyMicroApps.AAR](https://s3.ap-south-1.amazonaws.com/appsfly-aar/micro-app_v-0-1-1.aar)
 
 This library has the dependency on Core Library. This will enable developer to fly in MicroApps into the user's context of his application.
 
@@ -29,20 +28,21 @@ Goto Project Structure -> Add module (+)
 
 #### Add Dependencies to your main module's gradle file
 
-    compile('org.eclipse.paho:org.eclipse.paho.client.mqttv3:1.0.2') {exclude module: 'support-v4'}
-    compile('org.eclipse.paho:org.eclipse.paho.android.service:1.0.2') {exclude module: 'support-v4'}
     compile 'com.android.support:appcompat-v7:25.3.1'
     compile 'com.squareup.duktape:duktape-android:1.1.0'
-    compile 'net.steamcrafted:materialiconlib:1.0.9'
+    compile 'net.steamcrafted:materialiconlib:1.1.3'
     compile 'com.android.support:design:25.3.1'
+    compile 'com.squareup.okhttp3:okhttp:3.8.0'
+    compile('io.socket:socket.io-client:0.8.3') {
+        exclude group: 'org.json', module: 'json'
+    }
     compile project(':core-v-1-0-3')
     compile project(':micro-app-v-1-0-3')
 
 
 > Skip step 3 if MicroApp SDK is not included.
-> Also, if a support dependency is already added to the project, be sure to exclude it as above.
+> Also, if a support dependency is already added to the project, be sure to exclude from above.
 > Note: Our Nexus repo will be setup soon for managing these dependencies.
-
 
 ### Step 5
 
@@ -64,7 +64,7 @@ Override your Application's Instance onCreate() method
 		AppsFlyProvider.getInstance().initialize(appsFlyClientConfigs, this);
 	}
 
-> Note: This will start the process of syncing MicroApp Metadata required to run MicroApp in your application. PROJECT_ID, MICROAPP_ID & ASSOCIATION_KEY can be obtained from MicroApp Service Provider.
+> Note: This will start the process of syncing Metadata required to run MicroApp in your application. PROJECT_ID, MICROAPP_ID & ASSOCIATION_KEY can be obtained from MicroApp Service Provider.
 
 
 
@@ -72,9 +72,9 @@ Override your Application's Instance onCreate() method
 
 #### Fly in MicroApp into context of user
 
-To launch the MicroApp by running the following snippet anywhere you want.
+To launch the MicroApp, run the following snippet where there is a call to action.
 
 	AppsFlyProvider.getInstance().pushApp("MICROAPP_ID", "ASSOCIATION_ID", "INTENT", new JSONObject(){"USER_CONTEXT_IN_JSON_FORMAT"}, context);
 
-> Note: This step will create a overlay activity showing the MicroApp.
+> Note: This will create an overlay activity showing the MicroApp.
 
