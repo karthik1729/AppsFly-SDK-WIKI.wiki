@@ -1,5 +1,6 @@
-We are still working on setting up our Nexus Repositories. Please download our AAR bundles to integrate our SDK.
+We are working on setting up our Nexus Repositories. Please download our AAR bundles to integrate our Android SDK.
 
+# To integrate the Android SDK
 
 ### Step 1
 #### Download Core Library
@@ -46,7 +47,7 @@ Goto Project Structure -> Add module (+)
 
 ### Step 5
 
-#### Initialize runtime with microApp configurations
+#### Initialize runtime with MicroApp configurations
 
 Override your Application's Instance onCreate() method 
 
@@ -78,3 +79,33 @@ To launch the MicroApp, run the following snippet where there is a call to actio
 
 > Note: This will create an overlay activity showing the MicroApp.
 
+___
+
+# Data into and out of MicroApp
+
+### To put data into the MicroApp:
+    
+    //Put user context data inside a JSONobject and pass it as intent data.
+    JSONObject userContextData = new JSONObject();
+    data.put(*key* , *value*);
+    String intentString = "INTENT";
+    AppsFlyProvider.getInstance().pushApp("MICROAPP_ID", "ASSOCIATION_ID", intentString", userContextData, context);
+
+### To retrieve data from the MicroApp:
+
+    @Override
+    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+        if (resultCode == RESULT_OK && requestCode == AppsFlyProvider.REQUEST_CODE) {
+            String dataStr = data.getStringExtra("result");
+            JSONObject resultData;
+            try {
+                resultData = new JSONObject(dataStr);
+            } catch (JSONException e) {
+                e.printStackTrace();
+            }
+            //Get values from resultData with keys specified by the MicroApp Service Provider .
+            Object value1 = result.get(*key1*);
+            String value2 = result.getString(*key2*);
+        }
+    }
