@@ -34,9 +34,6 @@ Goto Project Structure -> Add module (+)
     compile 'net.steamcrafted:materialiconlib:1.1.3'
     compile 'com.android.support:design:25.3.1'
     compile 'com.squareup.okhttp3:okhttp:3.8.0'
-    compile('io.socket:socket.io-client:0.8.3') {
-        exclude group: 'org.json', module: 'json'
-    }
     compile project(':core_v-0-1-1')
     compile project(':micro-app_v-0-1-1')
 
