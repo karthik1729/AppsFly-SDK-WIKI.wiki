@@ -36,8 +36,8 @@ Goto Project Structure -> Add module (+)
     compile('io.socket:socket.io-client:0.8.3') {
         exclude group: 'org.json', module: 'json'
     }
-    compile project(':core-v-1-0-3')
-    compile project(':micro-app-v-1-0-3')
+    compile project(':core_v-0-1-1')
+    compile project(':micro-app_v-0-1-1')
 
 
 > Skip step 3 if MicroApp SDK is not included.
