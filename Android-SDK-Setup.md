@@ -4,13 +4,13 @@ We are working on setting up our Nexus Repositories. Please download our AAR bun
 
 ### Step 1
 #### Download Core Library
-Download [AppsFlyCore.AAR](https://s3.ap-south-1.amazonaws.com/appsfly-aar/core_v-0-1-1.aar)
+Download [AppsFlyCore.AAR](https://s3.ap-south-1.amazonaws.com/appsfly-aar/core_0_1_0.aar)
 
 Core library has all the libraries to run Appsfly Plugins.
 
 ### Step 2
 #### Download MicroApp Library
-Download [AppsFlyMicroApps.AAR](https://s3.ap-south-1.amazonaws.com/appsfly-aar/micro-app_v-0-1-1.aar)
+Download [AppsFlyMicroApps.AAR](https://s3.ap-south-1.amazonaws.com/appsfly-aar/micro-app_0_1_0.aar)
 
 This library has the dependency on Core Library. This will enable developer to fly in MicroApps into the user's context of his application.
 
@@ -29,43 +29,45 @@ Goto Project Structure -> Add module (+)
 
 #### Add Dependencies to your main module's gradle file
 
+    
     compile 'com.android.support:appcompat-v7:25.3.1'
     compile 'com.squareup.duktape:duktape-android:1.1.0'
-    compile 'net.steamcrafted:materialiconlib:1.1.3'
+    compile 'net.steamcrafted:materialiconlib:1.1.4'
     compile 'com.android.support:design:25.3.1'
     compile('io.socket:socket.io-client:0.8.3') {
+        // excluding org.json which is provided by Android
         exclude group: 'org.json', module: 'json'
     }
-    compile project(':core_v-0-1-1')
-    compile project(':micro-app_v-0-1-1')
+    compile project(':core')
+    compile project(':micro-app')
 
+> Note: __**If any dependencies are already added to the project, be sure to exclude it from above.**__
 
-> Skip step 3 if MicroApp SDK is not included.
-> Also, if a support dependency is already added to the project, be sure to exclude from above.
 > Note: Our Nexus repo will be setup soon for managing these dependencies.
 
 ### Step 5
 
 #### Initialize runtime with MicroApp configurations
 
-Override your Application's Instance onCreate() method 
+Override your Application/Activity3 Instance onCreate() method 
 
 	@Override
 	public void onCreate() {
 		super.onCreate();
-		String repoUrl = "REPO_URL"; // Current repo url is 'http://s3-ap-southeast-1.amazonaws.com/repo.appsfly.io'
-		String projectId = "PROJECT_ID"; // Project under which MicroApp is created
-		String microAppId = "MICROAPP_ID"; // MicroApp Id
+		String repoUrl = "REPO_URL"; // Current repo url is 'https://microapps.appsfly.io/executor/fetch-build'
+		String microModuleId = "MICRO_MODULE_ID"; // MicroApp Id
 		String associationKey = "YOUR_ASSOCIATION_KEY"; // Association key created on the dashboard
 
 		ArrayList<AppsFlyClientConfig> appsFlyClientConfigs = new ArrayList<AppsFlyClientConfig>();
-		AppsFlyClientConfig appsflyConfig = new AppsFlyClientConfig(projectId, microAppId,  associationKey, repoUrl);
+		AppsFlyClientConfig appsflyConfig = new AppsFlyClientConfig(microModuleId,  associationKey, repoUrl);
 		appsFlyClientConfigs.add(appsflyConfig);
 		AppsFlyProvider.getInstance().initialize(appsFlyClientConfigs, this);
 	}
 
-> Note: This will start the process of syncing Metadata required to run MicroApp in your application. PROJECT_ID, MICROAPP_ID & ASSOCIATION_KEY can be obtained from MicroApp Service Provider.
+This will start the process of syncing Metadata required to run MicroApp in your application. 
 
+> Note: **If you are using application class, do not forget to reference the class name in your manifest file.**
+> Note: PROJECT_ID, MICROAPP_ID & ASSOCIATION_KEY can be obtained from MicroApp Service Provider.
 
 
 ### Step 6
@@ -74,7 +76,7 @@ Override your Application's Instance onCreate() method
 
 To launch the MicroApp, run the following snippet where there is a call to action.
 
-	AppsFlyProvider.getInstance().pushApp("MICROAPP_ID", "ASSOCIATION_ID", "INTENT", new JSONObject(){"USER_CONTEXT_IN_JSON_FORMAT"}, context);
+	AppsFlyProvider.getInstance().pushApp("MICRO_MODULE_ID", "ASSOCIATION_ID", "INTENT", new JSONObject()*{}*, context);
 
 > Note: This will create an overlay activity showing the MicroApp.
 
@@ -88,7 +90,7 @@ ___
     JSONObject userContextData = new JSONObject();
     data.put(*key* , *value*);
     String intentString = "INTENT";
-    AppsFlyProvider.getInstance().pushApp("MICROAPP_ID", "ASSOCIATION_ID", intentString", userContextData, context);
+    AppsFlyProvider.getInstance().pushApp("MICRO_MODULE_ID", "ASSOCIATION_ID", intentString", userContextData, context);
 
 ### To retrieve data from the MicroApp:
 
@@ -108,3 +110,4 @@ ___
             String value2 = result.getString(*key2*);
         }
     }
+***
