@@ -1,6 +1,6 @@
 We are working on setting up our Nexus Repositories. Please download our AAR bundles to integrate our Android SDK.
 
-# To integrate the Android SDK
+# Here's how to integrate the Android SDK
 
 ### Step 1
 #### Download Core Library
