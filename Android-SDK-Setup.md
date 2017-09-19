@@ -110,4 +110,8 @@ ___
             String value2 = result.getString(*key2*);
         }
     }
-***
+___
+
+# Production release for Core/MicroApp SDK:
+
+The SDK available for download in this integration documentation is in a sandbox environment. Contact the integrations@appsfly.io to get a production build.
