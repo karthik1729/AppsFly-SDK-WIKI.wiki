@@ -25,35 +25,6 @@ This library has the dependency on Core Library. This will enable MicroApps to f
 
 ### Step 3
 
-#### Add the dowloaded libraries as modules to the parent android project.
-
-Add Core and MicroApp libraries individually as modules in the project structure.
-
-Goto Project Structure -> Add module (+)
-
-
-### Step 4
-
-#### Add Dependencies to your main module's gradle file
-
-    
-    compile 'com.android.support:appcompat-v7:25.3.1'
-    compile 'com.squareup.duktape:duktape-android:1.1.0'
-    compile 'net.steamcrafted:materialiconlib:1.1.4'
-    compile 'com.android.support:design:25.3.1'
-    compile('io.socket:socket.io-client:0.8.3') {
-        // excluding org.json which is provided by Android
-        exclude group: 'org.json', module: 'json'
-    }
-    compile project(':core')
-    compile project(':micro-app')
-
-> Note: __**If any dependencies are already added to the project, be sure to exclude it from above.**__
-
-> Note: Our Nexus repo will be setup soon for managing these dependencies.
-
-### Step 5
-
 #### Initialize runtime with MicroApp configurations
 
 Override your Application/Activity3 Instance onCreate() method 
@@ -77,7 +48,7 @@ This will start the process of syncing Metadata required to run MicroApp in your
 > Note: PROJECT_ID, MICROAPP_ID & ASSOCIATION_KEY can be obtained from MicroApp Service Provider.
 
 
-### Step 6
+### Step 4
 
 #### Fly in MicroApp into context of user
 
