@@ -3,6 +3,7 @@ We are working on setting up our Nexus Repositories. Please download our AAR bun
 
 ### Step 1
 #### Add jitpack.io maven repository:
+Add the following to the root gradle file.
 	allprojects {
 		repositories {
 			...
