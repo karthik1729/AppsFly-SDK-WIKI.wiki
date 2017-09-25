@@ -1,18 +1,25 @@
 We are working on setting up our Nexus Repositories. Please download our AAR bundles to integrate our Android SDK.
-
 # Here's how to integrate the Android SDK
 
 ### Step 1
-#### Download Core Library
-Download [AppsFlyCore.AAR](https://s3.ap-south-1.amazonaws.com/appsfly-aar/core_0_1_0.aar)
+#### Add jitpack.io maven repository:
+	allprojects {
+		repositories {
+			...
+			maven { url 'https://jitpack.io' }
+		}
+	}
+
+### Step 2
+#### Add Core Library as a gradle dependency
+    compile 'com.github.appsflyio.appsfly-runtime-android:core:v0.0.8'
 
 Core library has all the libraries to run Appsfly Plugins.
 
-### Step 2
-#### Download MicroApp Library
-Download [AppsFlyMicroApps.AAR](https://s3.ap-south-1.amazonaws.com/appsfly-aar/micro-app_0_1_0.aar)
+#### Add Microapp Library as a gradle dependency
+    compile 'com.github.appsflyio.appsfly-runtime-android:micro-app:v0.0.8'
 
-This library has the dependency on Core Library. This will enable developer to fly in MicroApps into the user's context of his application.
+This library has the dependency on Core Library. This will enable MicroApps to fly into the user's context in the publisher application.
 
 > Note: If MicroApps are not used in the publisher application, skip Step 2.
 
